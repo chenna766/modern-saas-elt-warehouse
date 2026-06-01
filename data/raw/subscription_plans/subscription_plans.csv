@@ -1,0 +1,4 @@
+plan_id,plan_name,monthly_price,billing_cycle,max_users
+PLAN_BASIC,Basic,29,monthly,5
+PLAN_PRO,Pro,99,monthly,25
+PLAN_ENTERPRISE,Enterprise,499,monthly,100

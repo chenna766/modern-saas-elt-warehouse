@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: raw
+    database: SAAS_ELT_WAREHOUSE
+    schema: RAW
+    tables:
+      - name: CUSTOMERS
+      - name: SUBSCRIPTION_PLANS
+      - name: SUBSCRIPTIONS
+      - name: PAYMENTS
+      - name: SUPPORT_TICKETS
+      - name: PRODUCT_EVENTS

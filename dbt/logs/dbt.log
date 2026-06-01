@@ -1,0 +1,31 @@
+[0m08:31:53.186086 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x103675580>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1047204c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1047207f0>]}
+
+
+============================== 08:31:53.190258 | f2af4d9a-24ad-41c4-a1e0-a7787a5c69e5 ==============================
+[0m08:31:53.190258 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m08:31:53.190845 [debug] [MainThread]: running dbt with arguments {'log_cache_events': 'False', 'introspect': 'True', 'quiet': 'False', 'static_parser': 'True', 'printer_width': '80', 'log_path': 'logs', 'debug': 'False', 'use_colors': 'True', 'warn_error': 'None', 'no_print': 'None', 'use_experimental_parser': 'False', 'log_format': 'default', 'partial_parse': 'True', 'version_check': 'True', 'write_json': 'True', 'empty': 'None', 'profiles_dir': '/Users/chenna/.dbt', 'fail_fast': 'False', 'cache_selected_only': 'False', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'target_path': 'None', 'invocation_command': 'dbt init saas_elt_dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m08:31:53.203756 [info ] [MainThread]: Creating dbt configuration folder at /Users/chenna/.dbt
+[0m08:31:53.205373 [debug] [MainThread]: Starter project path: /Users/chenna/modern-saas-elt-warehouse/modern-saas-elt-warehouse/modern-saas-elt-warehouse/.venv/lib/python3.9/site-packages/dbt/include/starter_project
+[0m08:31:53.212836 [info ] [MainThread]: 
+Your new dbt project "saas_elt_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m08:31:53.213270 [info ] [MainThread]: Setting up your profile.
+[0m08:33:48.194829 [info ] [MainThread]: Profile saas_elt_dbt written to /Users/chenna/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m08:33:48.206496 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 115.09629, "process_in_blocks": "0", "process_kernel_time": 0.299838, "process_mem_max_rss": "158580736", "process_out_blocks": "0", "process_user_time": 1.855698}
+[0m08:33:48.207489 [debug] [MainThread]: Command `dbt init` succeeded at 08:33:48.207325 after 115.10 seconds
+[0m08:33:48.208266 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x103675580>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104720190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104701610>]}
+[0m08:33:48.209064 [debug] [MainThread]: Flushing usage events
+[0m08:33:50.231399 [debug] [MainThread]: An error was encountered while trying to flush usage events
